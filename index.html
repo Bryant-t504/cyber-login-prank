@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Secure Access</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Matrix Background -->
+<canvas id="matrix"></canvas>
+
+<!-- Lightning Cursor -->
+<div id="lightning"></div>
+
+<!-- Main Container -->
+<div class="container">
+  <h1>SECURE LOGIN</h1>
+
+  <input 
+    type="text" 
+    id="username" 
+    placeholder="Username"
+    autocomplete="off"
+  />
+
+  <input 
+    type="password" 
+    id="password" 
+    placeholder="Access Code"
+  />
+
+  <button id="loginBtn">ACCESS</button>
+
+  <p class="attempts">
+    Attempts left: <span id="tries">10</span>
+  </p>
+
+  <p class="status" id="status"></p>
+</div>
+
+<!-- Face Scan -->
+<div class="face-scan hidden" id="faceScan">
+  <div class="scan-box"></div>
+  <p>Scanning Identity…</p>
+</div>
+
+<!-- Countdown -->
+<div class="countdown hidden" id="countdown">
+  <h2>SYSTEM SELF DESTRUCT</h2>
+  <span id="count">10</span>
+</div>
+
+<!-- Sounds -->
+<audio id="scanSound" src="/sound/sfx-starship-scanning-sonar-sound-effect-285866.mp3"></audio>
+<audio id="bombSound" src="/sound/intruder-alert-181439.mp3"></audio>
+<audio id="finalAlarm" src="/sound/vital-sign-sfx-164300.mp3" loop></audio>
+
+<script src="script.js"></script>
+</body>
+
+</html>
